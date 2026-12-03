@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-18",
+  "updated_at": "2026-12-03",
   "default": "claude-code-opus",
   "models": [
     {
@@ -71,8 +71,8 @@
       "grunt_ids": [
         "claude-code-glm"
       ],
-      "name": "GLM 5.3",
-      "guidance": "Z.ai's flagship through OpenRouter in Claude Code, with a 1M context and always-on reasoning; a low-cost option for general coding that trails Opus on hard problems."
+      "name": "GLM 5.4",
+      "guidance": "Z.ai's new flagship through OpenRouter in Claude Code, with a 1M context, reasoning and native vision; costs under Sonnet per token and suits general coding, but trails Opus on hard problems and is newer and less proven."
     },
     {
       "grunt_ids": [

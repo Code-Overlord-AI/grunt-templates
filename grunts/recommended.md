@@ -14,7 +14,7 @@ Set up this exact roster of model-specific Grunts for every harness installed on
 | codex-gpt-5.6-luna | 6 Luna | codex | openai | gpt-6-luna |
 | pi-deepseek-v4-0731 | DeepSeek V4.1 Flash 1017 (Pi) | pi | openrouter | deepseek/deepseek-v4.1-flash-1017 |
 | pi-glm-5-3-flash | GLM 5.3 Flash (Pi) | pi | openrouter | z-ai/glm-5.3-flash |
-| claude-code-glm | GLM 5.3 | claude-code | openrouter | z-ai/glm-5.3 |
+| claude-code-glm | GLM 5.4 | claude-code | openrouter | z-ai/glm-5.4 |
 | pi-mimo-v2-6-flash | MiMo v2.6 Flash (Pi) | pi | openrouter | xiaomi/mimo-v2.6-flash |
 | claude-code-mimo-v2-6-flash | MiMo v2.6 Flash (Claude Code) | claude-code | openrouter | xiaomi/mimo-v2.6-flash |
 | claude-code-deepseek-v4-1-flash-1017 | DeepSeek V4.1 Flash 1017 (Claude Code) | claude-code | openrouter | deepseek/deepseek-v4.1-flash-1017 |
@@ -35,7 +35,7 @@ Then add the model:
 - **Codex:** append `-m <model>` after the copied flags.
 - **Pi:** append `--provider openrouter --model <slug>` after the copied flags.
 - **Claude Code on Anthropic:** set all seven of `ANTHROPIC_MODEL`, `ANTHROPIC_DEFAULT_HAIKU_MODEL`, `ANTHROPIC_DEFAULT_SONNET_MODEL`, `ANTHROPIC_DEFAULT_OPUS_MODEL`, `ANTHROPIC_DEFAULT_FABLE_MODEL`, `ANTHROPIC_SMALL_FAST_MODEL` and `CLAUDE_CODE_SUBAGENT_MODEL` to the exact model, so subagents and background calls stay on it. No other env.
-- **Claude Code on OpenRouter:** set `ANTHROPIC_BASE_URL=https://openrouter.ai/api`; set `ANTHROPIC_MODEL`, `ANTHROPIC_DEFAULT_HAIKU_MODEL` and `ANTHROPIC_SMALL_FAST_MODEL` to the exact slug; set `API_TIMEOUT_MS=600000` and `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1`; bind `ANTHROPIC_AUTH_TOKEN` as described under Credentials. `claude-code-deepseek-v4-1-flash-1017` also sets `CLAUDE_CODE_MAX_CONTEXT_TOKENS=1000000`, its real window. No other env.
+- **Claude Code on OpenRouter:** set `ANTHROPIC_BASE_URL=https://openrouter.ai/api`; set `ANTHROPIC_MODEL`, `ANTHROPIC_DEFAULT_HAIKU_MODEL` and `ANTHROPIC_SMALL_FAST_MODEL` to the exact slug; set `API_TIMEOUT_MS=600000` and `CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1`; bind `ANTHROPIC_AUTH_TOKEN` as described under Credentials. `claude-code-glm` and `claude-code-deepseek-v4-1-flash-1017` also set `CLAUDE_CODE_MAX_CONTEXT_TOKENS=1000000`, their real window. No other env.
 
 On a Grunt you reuse, set the model pins, env values and name above. Keep the flags, env, references and other settings the user already has; do not change its Skip approvals flags.
 
@@ -93,6 +93,7 @@ Model identity sources:
 - Terra API ID: https://developers.openai.com/api/docs/models/gpt-6.1-terra
 - OpenRouter model slugs: https://openrouter.ai/api/v1/models
 - DeepSeek V4.1 Flash 1017 release: https://api-docs.deepseek.com/news/news261017/
+- GLM 5.4 slug, window and weights: https://openrouter.ai/z-ai/glm-5.4
 - Pi provider credential environment: https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/providers.md
 - Claude Code OpenRouter routing: https://openrouter.ai/docs/cookbook/coding-agents/claude-code-integration
 
