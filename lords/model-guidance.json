@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-11",
   "default": "claude-code-opus",
   "models": [
     {
@@ -36,7 +36,7 @@
         "codex-gpt-6-astra"
       ],
       "name": "6.2 Astra",
-      "guidance": "OpenAI's most capable Codex model for the hardest end-to-end work, with up to a 1M context; it costs the same per token as Fable, so it is for hard problems where it is wanted by name, not for routine work."
+      "guidance": "OpenAI's previous Astra flagship (6.3 Astra arrived on 11 Dec 2026) for the hardest end-to-end work, with up to a 1M context; it costs the same per token as Fable, so it is for hard problems where it is wanted by name, not for routine work."
     },
     {
       "grunt_ids": [
