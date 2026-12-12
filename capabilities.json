@@ -42,7 +42,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://learn.chatgpt.com/docs/models",
         "https://learn.chatgpt.com/docs/config-file/config-reference",
@@ -88,7 +88,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://learn.chatgpt.com/docs/models",
         "https://learn.chatgpt.com/docs/config-file/config-reference",
@@ -136,12 +136,13 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://learn.chatgpt.com/docs/models",
         "https://learn.chatgpt.com/docs/config-file/config-reference",
         "https://learn.chatgpt.com/docs/app-server#list-models-modellist",
-        "https://registry.npmjs.org/@openai/codex/0.177.1"
+        "https://registry.npmjs.org/@openai/codex/0.177.1",
+        "https://github.com/openai/codex/blob/219674a394f68f29af6b2a10225c5bd176c9b74c/codex-rs/models-manager/models.json"
       ]
     },
     {
@@ -177,7 +178,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://learn.chatgpt.com/docs/models",
         "https://learn.chatgpt.com/docs/config-file/config-reference",
@@ -224,7 +225,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://code.claude.com/docs/en/model-config#adjust-effort-level",
         "https://code.claude.com/docs/en/cli-reference#cli-flags"
@@ -262,7 +263,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://code.claude.com/docs/en/model-config#adjust-effort-level",
         "https://code.claude.com/docs/en/cli-reference#cli-flags",
@@ -301,7 +302,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://code.claude.com/docs/en/model-config#adjust-effort-level",
         "https://code.claude.com/docs/en/cli-reference#cli-flags",
@@ -337,7 +338,7 @@
         }
       ],
       "recommended_default": "high",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://code.claude.com/docs/en/model-config#adjust-effort-level",
         "https://code.claude.com/docs/en/cli-reference#cli-flags"
@@ -376,7 +377,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://github.com/earendil-works/pi/blob/b9ab918c626ad3dd5edb58de037540f9467def88/packages/ai/src/models.ts",
         "https://github.com/earendil-works/pi/blob/b9ab918c626ad3dd5edb58de037540f9467def88/packages/coding-agent/docs/cli.md",
@@ -421,7 +422,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://github.com/earendil-works/pi/blob/b9ab918c626ad3dd5edb58de037540f9467def88/packages/ai/src/models.ts",
         "https://github.com/earendil-works/pi/blob/b9ab918c626ad3dd5edb58de037540f9467def88/packages/coding-agent/docs/cli.md",
@@ -470,7 +471,7 @@
         }
       ],
       "recommended_default": "xhigh",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://github.com/earendil-works/pi/blob/b9ab918c626ad3dd5edb58de037540f9467def88/packages/ai/src/models.ts",
         "https://github.com/earendil-works/pi/blob/b9ab918c626ad3dd5edb58de037540f9467def88/packages/coding-agent/docs/cli.md",
@@ -507,7 +508,7 @@
         }
       ],
       "recommended_default": "high",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://github.com/earendil-works/pi/blob/b9ab918c626ad3dd5edb58de037540f9467def88/packages/ai/src/models.ts",
         "https://github.com/earendil-works/pi/blob/b9ab918c626ad3dd5edb58de037540f9467def88/packages/coding-agent/docs/cli.md",
@@ -547,7 +548,7 @@
         }
       ],
       "recommended_default": "high",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-12",
       "sources": [
         "https://github.com/earendil-works/pi/blob/a92283056d915c758799fcd904948ff0cb42628c/packages/ai/src/models.ts",
         "https://github.com/earendil-works/pi/blob/a92283056d915c758799fcd904948ff0cb42628c/packages/coding-agent/docs/cli.md",

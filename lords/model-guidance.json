@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "default": "claude-code-opus",
   "models": [
     {
@@ -36,7 +36,7 @@
         "codex-gpt-6-astra"
       ],
       "name": "6.3 Astra",
-      "guidance": "OpenAI's flagship Codex model for difficult coding and review tasks, with higher reasoning levels for complex problems."
+      "guidance": "OpenAI's newest flagship Codex model, for the hardest coding, review and research, with reasoning up to Ultra and a Persistent mode; it costs the same per token as Fable, about twice Opus, so routine work suits Sol or cheaper models."
     },
     {
       "grunt_ids": [
