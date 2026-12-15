@@ -12,14 +12,14 @@ Set up this exact roster of model-specific Grunts for every harness installed on
 | codex-gpt-5.6-sol | 6.2 Sol | codex | openai | gpt-6.2-sol |
 | codex-gpt-5.6-terra | 6.1 Terra | codex | openai | gpt-6.1-terra |
 | codex-gpt-5.6-luna | 6 Luna | codex | openai | gpt-6-luna |
-| pi-deepseek-v4-0731 | DeepSeek V4.1 Flash 1017 (Pi) | pi | openrouter | deepseek/deepseek-v4.1-flash-1017 |
+| pi-deepseek-v4-0731 | DeepSeek V4.1 Flash 1214 (Pi) | pi | openrouter | deepseek/deepseek-v4.1-flash-1214 |
 | pi-glm-5-3-flash | GLM 5.3 Flash (Pi) | pi | openrouter | z-ai/glm-5.3-flash |
 | claude-code-glm | GLM 5.4 | claude-code | openrouter | z-ai/glm-5.4 |
 | pi-mimo-v2-6-flash | MiMo v2.6 Flash (Pi) | pi | openrouter | xiaomi/mimo-v2.6-flash |
 | claude-code-mimo-v2-6-flash | MiMo v2.6 Flash (Claude Code) | claude-code | openrouter | xiaomi/mimo-v2.6-flash |
-| claude-code-deepseek-v4-1-flash-1017 | DeepSeek V4.1 Flash 1017 (Claude Code) | claude-code | openrouter | deepseek/deepseek-v4.1-flash-1017 |
+| claude-code-deepseek-v4-1-flash-1017 | DeepSeek V4.1 Flash 1214 (Claude Code) | claude-code | openrouter | deepseek/deepseek-v4.1-flash-1214 |
 
-Grunt IDs are stable handles. Rituals, Minions and the System Grunt launch Grunts by ID, so an ID stays the same after its model moves on (`codex-gpt-5.6-sol` runs 6.2 Sol). Keep the separate Pi and Claude Code entries even where their model is the same. Generic unpinned Grunts and unattached model profiles are not part of this roster.
+Grunt IDs are stable handles. Rituals, Minions and the System Grunt launch Grunts by ID, so an ID stays the same after its model moves on (`codex-gpt-5.6-sol` runs 6.2 Sol, `claude-code-deepseek-v4-1-flash-1017` runs V4.1 Flash 1214). Keep the separate Pi and Claude Code entries even where their model is the same. Generic unpinned Grunts and unattached model profiles are not part of this roster.
 
 ## Launch settings
 
@@ -92,7 +92,7 @@ Model identity sources:
 - Codex models and rollout: https://learn.chatgpt.com/docs/models
 - Terra API ID: https://developers.openai.com/api/docs/models/gpt-6.1-terra
 - OpenRouter model slugs: https://openrouter.ai/api/v1/models
-- DeepSeek V4.1 Flash 1017 release: https://api-docs.deepseek.com/news/news261017/
+- DeepSeek V4.1 Flash 1214 release: https://api-docs.deepseek.com/news/news261214/
 - GLM 5.4 slug, window and weights: https://openrouter.ai/z-ai/glm-5.4
 - Pi provider credential environment: https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/providers.md
 - Claude Code OpenRouter routing: https://openrouter.ai/docs/cookbook/coding-agents/claude-code-integration
