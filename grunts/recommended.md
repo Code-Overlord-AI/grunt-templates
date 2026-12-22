@@ -5,8 +5,8 @@ Set up this exact roster of model-specific Grunts for every harness installed on
 | Grunt ID | Name | Harness | Provider | Exact model |
 |---|---|---|---|---|
 | claude-code-haiku | Haiku | claude-code | anthropic | claude-haiku-5-5 |
-| claude-code-sonnet | Sonnet | claude-code | anthropic | claude-sonnet-5-5 |
-| claude-code-opus | Opus | claude-code | anthropic | claude-opus-5-5 |
+| claude-code-sonnet | Sonnet | claude-code | anthropic | claude-sonnet-5-6 |
+| claude-code-opus | Opus | claude-code | anthropic | claude-opus-5-6 |
 | claude-code-fable | Fable | claude-code | anthropic | claude-fable-5-2 |
 | codex-gpt-6-astra | 6.3 Astra | codex | openai | gpt-6.3-astra |
 | codex-gpt-5.6-sol | 6.2 Sol | codex | openai | gpt-6.2-sol |
@@ -76,7 +76,7 @@ The Claude Code OpenRouter Grunts carry their key as a `secret_refs` entry for `
 
 Before creating a Grunt or changing its model, get a short real answer from its exact model through the installed native CLI on this desktop. Use a nonpersistent invocation and never save a temporary Grunt for the check. Exit status alone is not an answer: inspect the reply. If the harness, account, credential or model is unavailable (including offline), leave that Grunt unchanged, mark it skipped with the reason and carry on with the rest. Never substitute another model to turn a skip into success, and never claim access from configuration or a catalog listing.
 
-Haiku 5.5 requires Claude Code 2.1.293 or later. An older installed version leaves that role skipped until the user upgrades.
+Haiku 5.5 requires Claude Code 2.1.293 or later, and Opus 5.6 and Sonnet 5.6 require Claude Code 2.1.354 or later. An older installed version leaves those roles skipped until the user upgrades.
 
 For every write use expected_version compare-and-set and reread the saved state. On conflict, reread and recompute only the intended changes. Reconcile uncertain writes before retrying the same run. Keep a private recovery record of changed fields through supported configuration history and run results, without exposing secrets. Changes apply to future launches; do not interrupt active sessions.
 

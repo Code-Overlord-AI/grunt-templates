@@ -7,8 +7,8 @@
       "name": "The Dark Lord's Choice",
       "description": "The Dark Lord's own war band: the best model-specific Grunt for each job, set up for every harness installed here. Matching Grunts are reused, and the bare Claude Code, Codex and Pi entries leave the Grunts menu once their models are in place.",
       "path": "grunts/recommended.md",
-      "updated_at": "2026-12-15",
-      "last_verified": "2026-12-16",
+      "updated_at": "2026-12-22",
+      "last_verified": "2026-12-22",
       "supported_harnesses": [
         "claude-code",
         "codex",
@@ -28,14 +28,14 @@
           "name": "Sonnet",
           "harness": "claude-code",
           "provider": "anthropic",
-          "model": "claude-sonnet-5-5"
+          "model": "claude-sonnet-5-6"
         },
         {
           "id": "claude-code-opus",
           "name": "Opus",
           "harness": "claude-code",
           "provider": "anthropic",
-          "model": "claude-opus-5-5"
+          "model": "claude-opus-5-6"
         },
         {
           "id": "claude-code-fable",
