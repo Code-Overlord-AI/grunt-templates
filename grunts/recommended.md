@@ -62,7 +62,7 @@ The roster replaces the bare `claude-code`, `codex` and `pi` built-ins. Switch e
 - at least one roster Grunt on its harness was configured successfully in this run or is already working;
 - it is not the System Grunt, and no Minion or Ritual launches it.
 
-Off means off everywhere: an off Grunt cannot launch from Summon, Minions, Rituals, phones or as the System Grunt. When any condition fails, or you cannot tell, leave it on and report why. Leave `agy` and `cursor` on. Change nothing else on a built-in and never delete one. Custom Grunts outside the roster keep their settings and their on/off state; if a built-in ID now holds a model-specific or custom configuration, report it and leave it alone.
+Off means off everywhere: an off Grunt cannot launch from Summon, Minions, Rituals, phones or as the System Grunt. When any condition fails, or you cannot tell, leave it on and report why. Leave `agy` on. Change nothing else on a built-in and never delete one. Custom Grunts outside the roster keep their settings and their on/off state; if a built-in ID now holds a model-specific or custom configuration, report it and leave it alone.
 
 ## Credentials
 
@@ -99,7 +99,7 @@ Model identity sources:
 
 ## Effort
 
-Effort belongs to each launch. Preserve the user's X High preference where the exact harness/provider/model and runtime metadata support it, and keep saved explicit launch choices. Use the existing verified capabilities catalog and actual account/CLI restrictions; Haiku 5.5's verified native choices are Low, Medium, High, X High and Max. Fall back to supported native behavior; High, Max and Ultra are distinct and unsupported X High must not be promoted to Max. Unknown combinations stay native. Do not create effort-specific Grunts or infer effort support from model existence. Cursor remains an available harness without app effort controls; Droid is excluded from recommendations.
+Effort belongs to each launch. Preserve the user's X High preference where the exact harness/provider/model and runtime metadata support it, and keep saved explicit launch choices. Use the existing verified capabilities catalog and actual account/CLI restrictions; Haiku 5.5's verified native choices are Low, Medium, High, X High and Max. Fall back to supported native behavior; High, Max and Ultra are distinct and unsupported X High must not be promoted to Max. Unknown combinations stay native. Do not create effort-specific Grunts or infer effort support from model existence.
 
 ## Report
 
